@@ -25,6 +25,8 @@ STATE = {"detector": None, "cv": None, "llm": None, "default": "cv"}
 def load_models():
     from agepred.cv_model import CVAgeModel
     from agepred.llm import GeminiAgeEstimator
+import utils.transport
+import utils.session
     STATE["detector"] = FaceDetector()
     STATE["cv"] = CVAgeModel()
     try:
